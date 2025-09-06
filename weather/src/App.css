@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@200;300;400;500;600;700;800&display=swap");
+*{
+  font-family:'Roboto Condensed',sans-serif;
+}
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #2f3640;
+  width: 100vw; 
+   height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container{
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px; 
+ width: 400px;
+ box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.input-container{
+  display: flex;
+  width: 100%;
+  border: 1px solid black;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+.cityinput{
+  flex: 1;
+  border: none;
+  height: 20px;
+  padding: 10px;
+  outline: none;
+  
+}
+
+.search-input{
+ padding: 5px;
+  cursor: pointer;
+  margin-top: 7px;
+  outline: none;
+}
+.image{
+  text-align: center;
+  margin-top: 40px;
+}
+.county,.temp,.location{
+  margin-top: 5px;
+  font-size: 40px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.location{
+  font-weight: 400;
+  color:#ffbc00;
+}
+.temp{
+  font-weight: 500;
+}
+.county{
+  font-size: 18px;
+  font-weight: 500;
+  color: #888;
+}
+.cord{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 10px;
+  text-align: center;
+}
+.cord div{
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+.cord div span{
+  font-size: 14px;
+}
+.humidity-percent,.cord div span:nth-child(2){
+  font-size: 20px;
+  font-weight: bold;
+  color: #666;
+ padding-top: 2px;
+}
+.data-container{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+.element{
+  text-align: center;
+}
+.text{
+  font-size: 17px;
+  color: #888;
+}
+.copyright{
+  text-align: center;
+  font-size: 15px;
+  color: #888;
+}
+.copyright span{
+  color: #333;
+}
+.icon{
+  height: 30px;
+  width: 30px;
+  margin-top: 7px;
+}
+.icon1{
+  height: 40px;
+  width:40px;
+}
+.data1{
+   margin-top: 10px;
+}
+.city-not-found,.error-message,.loading-message{
+  margin-top: 10px;
+  color: #888;
+  font-size: 25px;
+  font-weight: 400;
+  text-align: center;
+
+}.city-not-found{
+  color: rgb(218, 66, 66);
+}
